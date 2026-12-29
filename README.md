@@ -144,3 +144,7 @@ other adapters without changing the app or MCP identity.
 - A verified `.rig2/VERIFIED` marker enables Rig 2 controls automatically. The
   Settings override exists only for bringing up an unverified controller.
 - The app never starts a bare `next dev` process.
+
+## License
+
+MIT
